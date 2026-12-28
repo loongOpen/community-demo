@@ -1,0 +1,5 @@
+numpy==2.3.4
+mujoco==3.3.7
+drake==1.60.0
+scipy==1.16.3
+Pillow==12.2.0
